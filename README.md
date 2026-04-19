@@ -1,13 +1,37 @@
-# CodeAgent
+# CodeAgent 💻
 
-AI code generation agent with patterns from Devin, Claude Code, Cline.
+**AI Code Generation** - Multi-language, best practices.
 
 ## Features
-- Multi-language support
-- Pattern-based generation
-- Best practices enforcement
+
+- **🌐 Multi-Language** - Python, JS, Go, Rust
+- **✅ Best Practices** - Enforces standards
+- **🔍 Code Review** - Auto review
+
+## Installation
+
+```bash
+npm install codeagent
+```
 
 ## Usage
-```bash
-npx codeagent "create API"
+
+```typescript
+import { CodeGenerator } from 'codeagent';
+
+const gen = new CodeGenerator();
+const code = await gen.generate('typescript', 'Create a REST API');
+console.log(code);
 ```
+
+## Languages
+
+- JavaScript
+- TypeScript
+- Python
+- Go
+- Rust
+
+## License
+
+MIT
